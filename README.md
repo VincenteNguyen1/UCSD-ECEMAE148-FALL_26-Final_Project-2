@@ -1,4 +1,4 @@
-# Final project branch overlay
+# Team 2 Final Project. Autonomous Emergency Response Vehicle. (UCSD ECE/MAE 148 Fall 2026)
 
 This folder contains the project source updates and final setup notes prepared for the submission branch. It is an **overlay for the team's existing repository**, not a complete replacement for the repository: the original checkout was not present in this workspace. Keep the existing package metadata, GPS bridge, ping receiver, and OAK camera package files.
 
