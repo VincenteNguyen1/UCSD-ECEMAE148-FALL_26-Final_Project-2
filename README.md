@@ -31,6 +31,9 @@ This vehicle operates with ROS 2, an Arduino Mega 2560, raspberry Pi 5, 2 servo 
 -The entire car must be connected to a phone hotspot as any of the UCSD WiFi networks block the pinging site from working. 
 -In order to refine GPS navigation, an IMU would aid in the car's navigation precision.
 
+# Node workflow
+This image reflects the general idea of what ROS2 nodes are active in the Pi and how they interact with eachother.
+
 <img width="714" height="401" alt="image" src="https://github.com/user-attachments/assets/cd6fe32a-01f7-48b5-b13e-7b07b923ca27" />
 
 
