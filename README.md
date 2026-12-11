@@ -36,10 +36,10 @@ This image reflects the general idea of what ROS2 nodes are active in the Pi and
 
 <img width="714" height="401" alt="image" src="https://github.com/user-attachments/assets/cd6fe32a-01f7-48b5-b13e-7b07b923ca27" />
 
+# Gantt Chart
+<img width="931" height="325" alt="image" src="https://github.com/user-attachments/assets/19f730f5-20e2-470c-9b57-6d0ff0496dd5" />
 
-
-
-
+# Software Setup Documentation
 
 This folder contains the project source updates and final setup notes prepared for the submission branch. It is an **overlay for the team's existing repository**, not a complete replacement for the repository: the original checkout was not present in this workspace. Keep the existing package metadata, GPS bridge, ping receiver, and OAK camera package files.
 
